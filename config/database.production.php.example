@@ -1,0 +1,19 @@
+<?php
+/**
+ * Delivery System - Production Database Configuration
+ * Bu dosyayı database.php olarak kopyalayın ve kendi veritabanı bilgilerinizle güncelleyin
+ */
+
+return [
+    'host' => 'localhost', // Genellikle localhost, bazı hosting'lerde IP adresi olabilir
+    'port' => '3306', // MySQL default port
+    'dbname' => 'veritabani_adi', // DirectAdmin'de oluşturduğunuz veritabanı adı
+    'username' => 'kullanici_adi', // DirectAdmin'de oluşturduğunuz kullanıcı adı
+    'password' => 'sifre', // DirectAdmin'de oluşturduğunuz şifre
+    'charset' => 'utf8mb4',
+    'options' => [
+        PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
+        PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
+        PDO::ATTR_EMULATE_PREPARES => false,
+    ]
+];

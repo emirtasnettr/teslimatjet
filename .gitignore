@@ -1,0 +1,46 @@
+# Kurulum dosyası
+.installed
+
+# Composer
+/vendor/
+composer.lock
+
+# Node modules (varsa)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Environment files
+.env
+.env.local
+.env.production
+
+# Logs
+/logs/*
+!/logs/.gitkeep
+
+# Uploads (kullanıcı yüklemeleri)
+/public/uploads/*
+!/public/uploads/.gitkeep
+!/public/uploads/invoices/.gitkeep
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Temporary files
+*.tmp
+*.bak
+*.cache
+
+# Database dumps (opsiyonel - eğer hassas veri varsa)
+*.sql
+!database/schema.sql
+!database/schema.production.sql
+
+# PHP
+.phpunit.result.cache

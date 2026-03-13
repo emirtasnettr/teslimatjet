@@ -1,0 +1,10 @@
+# Delivery System Public .htaccess
+# mod_rewrite kontrolü ile
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    
+    # Eğer dosya veya klasör yoksa index.php'ye yönlendir
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^(.*)$ index.php [QSA,L]
+</IfModule>
